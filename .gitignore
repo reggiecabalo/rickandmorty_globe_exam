@@ -4,6 +4,16 @@
 
 ## User settings
 xcuserdata/
+DerivedData/
+build/
+*.xcworkspace
+*.xcuserstate
+*.xcuserdatad
+*.xcscmblueprint
+
+# SwiftPM
+.swiftpm/
+.build/
 
 ## Obj-C/Swift specific
 *.hmap
@@ -29,7 +39,8 @@ playground.xcworkspace
 # hence it is not needed unless you have added a package configuration file to your project
 # .swiftpm
 
-.build/
+# macOS
+.DS_Store
 
 # CocoaPods
 #

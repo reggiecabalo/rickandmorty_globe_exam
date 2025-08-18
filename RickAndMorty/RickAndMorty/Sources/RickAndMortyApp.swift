@@ -16,4 +16,4 @@ struct RickAndMortyApp: App {
         }
         .modelContainer(for: RMCharacter.self)
     }
-}   
+}

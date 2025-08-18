@@ -34,11 +34,12 @@ struct CharacterListView: View {
                             CharacterDetailView(character: character)
                         } label: {
                             HStack(spacing: 12) {
-                                AsyncImage(url: URL(string: character.image)) { img in
-                                    img.resizable().scaledToFill()
-                                } placeholder: { ProgressView() }
+                                CachedAsyncImage(url: URL(string: character.image)) {
+                                    AnyView(ProgressView())
+                                }
                                 .frame(width: 56, height: 56)
                                 .clipShape(Circle())
+                                .scaledToFill()
 
                                 VStack(alignment: .leading) {
                                     Text(character.name).font(.headline)

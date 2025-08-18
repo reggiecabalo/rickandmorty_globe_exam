@@ -13,9 +13,9 @@ struct CharacterDetailView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 16) {
-                AsyncImage(url: URL(string: character.image)) { img in
-                    img.resizable().scaledToFit()
-                } placeholder: { ProgressView() }
+                CachedAsyncImage(url: URL(string: character.image)) {
+                    AnyView(ProgressView())
+                }
                 .frame(maxHeight: 320)
                 .clipShape(RoundedRectangle(cornerRadius: 16))
 

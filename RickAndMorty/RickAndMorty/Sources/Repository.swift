@@ -18,7 +18,8 @@ final class CharacterRepository {
         self.service = service
         self.context = context
     }
-
+    
+    
     func loadCharacters(page: Int) async throws -> [RMCharacter] {
         let models = try await service.fetchCharacters(page: page)
 
